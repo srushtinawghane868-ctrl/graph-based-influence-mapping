@@ -1,0 +1,12 @@
+{
+    "total_nodes": 120,
+    "total_relationships": 736,
+    "graph_density": 0.051541,
+    "average_in_degree": 6.13,
+    "max_in_degree": 49,
+    "average_out_degree": 6.13,
+    "max_out_degree": 13,
+    "pearson_correlation": 0.7414,
+    "spearman_correlation": 0.9389,
+    "generated_at": "2026-12-08T09:46:30.902834"
+}

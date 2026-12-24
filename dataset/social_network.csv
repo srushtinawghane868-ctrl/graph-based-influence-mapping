@@ -1,0 +1,737 @@
+source,target,source_name,target_name,relationship,weight
+P001,P002,Dr. Elena Vance,Marcus Chen,FOLLOWS,2.1
+P001,P003,Dr. Elena Vance,Sarah Connor,FOLLOWS,1.6
+P001,P004,Dr. Elena Vance,Alex Morales,FOLLOWS,2.5
+P001,P005,Dr. Elena Vance,Priya Rivera,FOLLOWS,2.8
+P002,P001,Marcus Chen,Dr. Elena Vance,FOLLOWS,3.3
+P002,P003,Marcus Chen,Sarah Connor,FOLLOWS,2.6
+P002,P004,Marcus Chen,Alex Morales,FOLLOWS,1.8
+P002,P005,Marcus Chen,Priya Rivera,FOLLOWS,2.6
+P002,P006,Marcus Chen,Maya O'Connor,FOLLOWS,1.1
+P002,P007,Marcus Chen,David Martin,FOLLOWS,3.5
+P002,P008,Marcus Chen,Fatima Schmidt,FOLLOWS,3.1
+P003,P001,Sarah Connor,Dr. Elena Vance,FOLLOWS,2.1
+P003,P002,Sarah Connor,Marcus Chen,FOLLOWS,1.3
+P003,P004,Sarah Connor,Alex Morales,FOLLOWS,2.8
+P003,P005,Sarah Connor,Priya Rivera,FOLLOWS,2.1
+P003,P007,Sarah Connor,David Martin,FOLLOWS,3.2
+P004,P002,Alex Morales,Marcus Chen,FOLLOWS,1.8
+P004,P003,Alex Morales,Sarah Connor,FOLLOWS,1.4
+P004,P006,Alex Morales,Maya O'Connor,FOLLOWS,1.3
+P004,P007,Alex Morales,David Martin,FOLLOWS,2.6
+P004,P008,Alex Morales,Fatima Schmidt,FOLLOWS,2.5
+P005,P002,Priya Rivera,Marcus Chen,FOLLOWS,2.8
+P005,P006,Priya Rivera,Maya O'Connor,FOLLOWS,2.0
+P005,P008,Priya Rivera,Fatima Schmidt,FOLLOWS,2.5
+P006,P001,Maya O'Connor,Dr. Elena Vance,FOLLOWS,1.7
+P006,P003,Maya O'Connor,Sarah Connor,FOLLOWS,2.3
+P006,P005,Maya O'Connor,Priya Rivera,FOLLOWS,2.1
+P006,P008,Maya O'Connor,Fatima Schmidt,FOLLOWS,3.0
+P007,P001,David Martin,Dr. Elena Vance,FOLLOWS,1.3
+P007,P002,David Martin,Marcus Chen,FOLLOWS,2.6
+P007,P003,David Martin,Sarah Connor,FOLLOWS,3.2
+P007,P004,David Martin,Alex Morales,FOLLOWS,2.4
+P007,P005,David Martin,Priya Rivera,FOLLOWS,3.2
+P007,P006,David Martin,Maya O'Connor,FOLLOWS,2.1
+P007,P008,David Martin,Fatima Schmidt,FOLLOWS,3.2
+P008,P001,Fatima Schmidt,Dr. Elena Vance,FOLLOWS,2.0
+P008,P002,Fatima Schmidt,Marcus Chen,FOLLOWS,3.1
+P008,P003,Fatima Schmidt,Sarah Connor,FOLLOWS,2.0
+P008,P004,Fatima Schmidt,Alex Morales,FOLLOWS,2.8
+P008,P006,Fatima Schmidt,Maya O'Connor,FOLLOWS,1.8
+P008,P007,Fatima Schmidt,David Martin,FOLLOWS,1.8
+P009,P001,Carlos Diallo,Dr. Elena Vance,FOLLOWS,1.6
+P009,P003,Carlos Diallo,Sarah Connor,FOLLOWS,3.4
+P009,P004,Carlos Diallo,Alex Morales,FOLLOWS,2.7
+P009,P012,Carlos Diallo,Zoe Verma,FOLLOWS,2.2
+P009,P013,Carlos Diallo,Kenji Kowalski,FOLLOWS,1.2
+P009,P015,Carlos Diallo,Lucas Al-Mansoor,FOLLOWS,1.2
+P009,P016,Carlos Diallo,Mei Haddad,FOLLOWS,2.1
+P010,P001,Campus Buzz Bot,Dr. Elena Vance,FOLLOWS,2.9
+P010,P003,Campus Buzz Bot,Sarah Connor,FOLLOWS,1.9
+P010,P004,Campus Buzz Bot,Alex Morales,FOLLOWS,1.3
+P010,P005,Campus Buzz Bot,Priya Rivera,FOLLOWS,1.1
+P010,P007,Campus Buzz Bot,David Martin,FOLLOWS,3.4
+P010,P012,Campus Buzz Bot,Zoe Verma,FOLLOWS,2.4
+P010,P015,Campus Buzz Bot,Lucas Al-Mansoor,FOLLOWS,2.7
+P010,P016,Campus Buzz Bot,Mei Haddad,FOLLOWS,2.0
+P010,P017,Campus Buzz Bot,Tariq Nair,FOLLOWS,3.2
+P011,P001,Liam Sharma,Dr. Elena Vance,FOLLOWS,3.4
+P011,P002,Liam Sharma,Marcus Chen,FOLLOWS,2.1
+P011,P004,Liam Sharma,Alex Morales,FOLLOWS,3.3
+P011,P007,Liam Sharma,David Martin,FOLLOWS,1.1
+P011,P012,Liam Sharma,Zoe Verma,FOLLOWS,1.7
+P011,P014,Liam Sharma,Ananya Connor,FOLLOWS,1.8
+P011,P019,Liam Sharma,Arjun Lin,FOLLOWS,1.3
+P012,P001,Zoe Verma,Dr. Elena Vance,FOLLOWS,2.3
+P012,P004,Zoe Verma,Alex Morales,FOLLOWS,1.4
+P012,P007,Zoe Verma,David Martin,FOLLOWS,2.2
+P012,P013,Zoe Verma,Kenji Kowalski,FOLLOWS,3.1
+P012,P015,Zoe Verma,Lucas Al-Mansoor,FOLLOWS,1.9
+P012,P020,Zoe Verma,Ingrid Takahashi,FOLLOWS,2.4
+P013,P003,Kenji Kowalski,Sarah Connor,FOLLOWS,1.3
+P013,P004,Kenji Kowalski,Alex Morales,FOLLOWS,1.7
+P013,P005,Kenji Kowalski,Priya Rivera,FOLLOWS,1.6
+P013,P008,Kenji Kowalski,Fatima Schmidt,FOLLOWS,2.1
+P013,P011,Kenji Kowalski,Liam Sharma,FOLLOWS,2.4
+P013,P015,Kenji Kowalski,Lucas Al-Mansoor,FOLLOWS,2.9
+P013,P018,Kenji Kowalski,Chloe Becker,FOLLOWS,2.6
+P014,P002,Ananya Connor,Marcus Chen,FOLLOWS,2.7
+P014,P003,Ananya Connor,Sarah Connor,FOLLOWS,2.4
+P014,P004,Ananya Connor,Alex Morales,FOLLOWS,2.5
+P014,P005,Ananya Connor,Priya Rivera,FOLLOWS,2.6
+P014,P006,Ananya Connor,Maya O'Connor,FOLLOWS,2.7
+P014,P008,Ananya Connor,Fatima Schmidt,FOLLOWS,1.1
+P014,P009,Ananya Connor,Carlos Diallo,FOLLOWS,1.7
+P014,P010,Ananya Connor,Campus Buzz Bot,FOLLOWS,2.9
+P014,P012,Ananya Connor,Zoe Verma,FOLLOWS,3.3
+P014,P016,Ananya Connor,Mei Haddad,FOLLOWS,1.9
+P014,P017,Ananya Connor,Tariq Nair,FOLLOWS,1.5
+P014,P019,Ananya Connor,Arjun Lin,FOLLOWS,1.4
+P014,P020,Ananya Connor,Ingrid Takahashi,FOLLOWS,2.6
+P015,P003,Lucas Al-Mansoor,Sarah Connor,FOLLOWS,1.2
+P015,P006,Lucas Al-Mansoor,Maya O'Connor,FOLLOWS,2.9
+P015,P007,Lucas Al-Mansoor,David Martin,FOLLOWS,3.4
+P015,P008,Lucas Al-Mansoor,Fatima Schmidt,FOLLOWS,1.2
+P015,P014,Lucas Al-Mansoor,Ananya Connor,FOLLOWS,2.3
+P015,P019,Lucas Al-Mansoor,Arjun Lin,FOLLOWS,1.9
+P015,P020,Lucas Al-Mansoor,Ingrid Takahashi,FOLLOWS,2.1
+P016,P001,Mei Haddad,Dr. Elena Vance,FOLLOWS,1.4
+P016,P002,Mei Haddad,Marcus Chen,FOLLOWS,1.8
+P016,P003,Mei Haddad,Sarah Connor,FOLLOWS,1.8
+P016,P004,Mei Haddad,Alex Morales,FOLLOWS,3.4
+P016,P006,Mei Haddad,Maya O'Connor,FOLLOWS,2.5
+P016,P009,Mei Haddad,Carlos Diallo,FOLLOWS,3.2
+P016,P015,Mei Haddad,Lucas Al-Mansoor,FOLLOWS,1.4
+P016,P018,Mei Haddad,Chloe Becker,FOLLOWS,2.9
+P016,P020,Mei Haddad,Ingrid Takahashi,FOLLOWS,1.1
+P017,P001,Tariq Nair,Dr. Elena Vance,FOLLOWS,1.2
+P017,P003,Tariq Nair,Sarah Connor,FOLLOWS,2.1
+P017,P005,Tariq Nair,Priya Rivera,FOLLOWS,2.1
+P017,P006,Tariq Nair,Maya O'Connor,FOLLOWS,2.5
+P017,P011,Tariq Nair,Liam Sharma,FOLLOWS,2.0
+P017,P012,Tariq Nair,Zoe Verma,FOLLOWS,1.5
+P017,P018,Tariq Nair,Chloe Becker,FOLLOWS,2.3
+P018,P002,Chloe Becker,Marcus Chen,FOLLOWS,1.9
+P018,P004,Chloe Becker,Alex Morales,FOLLOWS,1.3
+P018,P005,Chloe Becker,Priya Rivera,FOLLOWS,2.7
+P018,P008,Chloe Becker,Fatima Schmidt,FOLLOWS,2.5
+P018,P009,Chloe Becker,Carlos Diallo,FOLLOWS,2.3
+P018,P011,Chloe Becker,Liam Sharma,FOLLOWS,1.8
+P018,P019,Chloe Becker,Arjun Lin,FOLLOWS,1.6
+P019,P001,Arjun Lin,Dr. Elena Vance,FOLLOWS,3.5
+P019,P002,Arjun Lin,Marcus Chen,FOLLOWS,1.1
+P019,P004,Arjun Lin,Alex Morales,FOLLOWS,1.5
+P019,P005,Arjun Lin,Priya Rivera,FOLLOWS,3.4
+P019,P007,Arjun Lin,David Martin,FOLLOWS,2.9
+P019,P008,Arjun Lin,Fatima Schmidt,FOLLOWS,2.9
+P019,P011,Arjun Lin,Liam Sharma,FOLLOWS,1.7
+P019,P012,Arjun Lin,Zoe Verma,FOLLOWS,1.3
+P019,P013,Arjun Lin,Kenji Kowalski,FOLLOWS,2.2
+P019,P018,Arjun Lin,Chloe Becker,FOLLOWS,2.1
+P020,P005,Ingrid Takahashi,Priya Rivera,FOLLOWS,1.3
+P020,P007,Ingrid Takahashi,David Martin,FOLLOWS,2.3
+P020,P010,Ingrid Takahashi,Campus Buzz Bot,FOLLOWS,1.6
+P020,P011,Ingrid Takahashi,Liam Sharma,FOLLOWS,2.4
+P020,P012,Ingrid Takahashi,Zoe Verma,FOLLOWS,2.7
+P020,P014,Ingrid Takahashi,Ananya Connor,FOLLOWS,1.9
+P020,P017,Ingrid Takahashi,Tariq Nair,FOLLOWS,2.0
+P020,P019,Ingrid Takahashi,Arjun Lin,FOLLOWS,2.9
+P021,P002,Siddharth Lindqvist,Marcus Chen,FOLLOWS,2.1
+P021,P003,Siddharth Lindqvist,Sarah Connor,FOLLOWS,2.1
+P021,P009,Siddharth Lindqvist,Carlos Diallo,FOLLOWS,1.2
+P021,P014,Siddharth Lindqvist,Ananya Connor,FOLLOWS,1.8
+P021,P020,Siddharth Lindqvist,Ingrid Takahashi,FOLLOWS,2.1
+P022,P004,Yuki Gupta,Alex Morales,FOLLOWS,2.0
+P022,P005,Yuki Gupta,Priya Rivera,FOLLOWS,2.6
+P022,P006,Yuki Gupta,Maya O'Connor,FOLLOWS,1.7
+P022,P009,Yuki Gupta,Carlos Diallo,FOLLOWS,2.0
+P022,P015,Yuki Gupta,Lucas Al-Mansoor,FOLLOWS,3.4
+P022,P034,Yuki Gupta,Marcus Zhang,FOLLOWS,1.4
+P022,P094,Yuki Gupta,Divya Verma,FOLLOWS,3.4
+P023,P005,Nadia Chen,Priya Rivera,FOLLOWS,2.2
+P023,P018,Nadia Chen,Chloe Becker,FOLLOWS,2.7
+P023,P071,Nadia Chen,David Lindqvist,FOLLOWS,1.9
+P024,P002,Vikram Santana,Marcus Chen,FOLLOWS,2.1
+P024,P005,Vikram Santana,Priya Rivera,FOLLOWS,1.3
+P024,P006,Vikram Santana,Maya O'Connor,FOLLOWS,2.1
+P024,P014,Vikram Santana,Ananya Connor,FOLLOWS,2.0
+P024,P072,Vikram Santana,Fatima Gupta,FOLLOWS,1.2
+P025,P004,Hannah Zhang,Alex Morales,FOLLOWS,3.2
+P025,P007,Hannah Zhang,David Martin,FOLLOWS,2.9
+P025,P008,Hannah Zhang,Fatima Schmidt,FOLLOWS,1.6
+P025,P012,Hannah Zhang,Zoe Verma,FOLLOWS,2.9
+P025,P037,Hannah Zhang,Priya Rao,FOLLOWS,1.2
+P025,P055,Hannah Zhang,Nadia Connor,FOLLOWS,2.6
+P025,P091,Hannah Zhang,Rohan Diallo,FOLLOWS,2.3
+P026,P001,Gabriel Ivanova,Dr. Elena Vance,FOLLOWS,1.5
+P026,P006,Gabriel Ivanova,Maya O'Connor,FOLLOWS,2.9
+P026,P014,Gabriel Ivanova,Ananya Connor,FOLLOWS,1.9
+P026,P068,Gabriel Ivanova,Alex Becker,FOLLOWS,3.4
+P027,P004,Rohan Menon,Alex Morales,FOLLOWS,2.6
+P027,P006,Rohan Menon,Maya O'Connor,FOLLOWS,1.4
+P027,P008,Rohan Menon,Fatima Schmidt,FOLLOWS,1.3
+P027,P009,Rohan Menon,Carlos Diallo,FOLLOWS,1.6
+P027,P013,Rohan Menon,Kenji Kowalski,FOLLOWS,1.4
+P027,P105,Rohan Menon,Carlos Connor,FOLLOWS,1.4
+P028,P007,Leila Rao,David Martin,FOLLOWS,2.9
+P028,P012,Leila Rao,Zoe Verma,FOLLOWS,1.2
+P028,P015,Leila Rao,Lucas Al-Mansoor,FOLLOWS,3.4
+P028,P058,Leila Rao,Gabriel Nair,FOLLOWS,2.6
+P028,P118,Leila Rao,Yuki Menon,FOLLOWS,2.2
+P029,P007,Mateo Dubois,David Martin,FOLLOWS,2.4
+P029,P011,Mateo Dubois,Liam Sharma,FOLLOWS,2.4
+P029,P013,Mateo Dubois,Kenji Kowalski,FOLLOWS,2.7
+P029,P053,Mateo Dubois,Siddharth Verma,FOLLOWS,3.2
+P030,P011,Divya Patel,Liam Sharma,FOLLOWS,2.6
+P030,P012,Divya Patel,Zoe Verma,FOLLOWS,3.5
+P030,P013,Divya Patel,Kenji Kowalski,FOLLOWS,1.8
+P030,P017,Divya Patel,Tariq Nair,FOLLOWS,3.4
+P030,P018,Divya Patel,Chloe Becker,FOLLOWS,1.8
+P031,P002,Julian Santos,Marcus Chen,FOLLOWS,2.1
+P031,P006,Julian Santos,Maya O'Connor,FOLLOWS,2.2
+P031,P009,Julian Santos,Carlos Diallo,FOLLOWS,2.6
+P031,P019,Julian Santos,Arjun Lin,FOLLOWS,3.0
+P031,P091,Julian Santos,Rohan Diallo,FOLLOWS,2.5
+P032,P004,Amara Vance,Alex Morales,FOLLOWS,1.9
+P032,P011,Amara Vance,Liam Sharma,FOLLOWS,1.2
+P032,P014,Amara Vance,Ananya Connor,FOLLOWS,2.2
+P032,P017,Amara Vance,Tariq Nair,FOLLOWS,1.1
+P032,P044,Amara Vance,Zoe Tanaka,FOLLOWS,1.9
+P032,P116,Amara Vance,Ingrid Zhang,FOLLOWS,1.7
+P033,P001,Elena Santana,Dr. Elena Vance,FOLLOWS,2.6
+P033,P002,Elena Santana,Marcus Chen,FOLLOWS,3.4
+P033,P014,Elena Santana,Ananya Connor,FOLLOWS,1.2
+P033,P017,Elena Santana,Tariq Nair,FOLLOWS,2.5
+P033,P051,Elena Santana,Arjun Kim,FOLLOWS,2.0
+P033,P081,Elena Santana,Tariq Santos,FOLLOWS,2.5
+P033,P093,Elena Santana,Mateo Sharma,FOLLOWS,3.4
+P034,P011,Marcus Zhang,Liam Sharma,FOLLOWS,2.8
+P034,P020,Marcus Zhang,Ingrid Takahashi,FOLLOWS,1.1
+P034,P028,Marcus Zhang,Leila Rao,FOLLOWS,3.3
+P034,P070,Marcus Zhang,Maya Takahashi,FOLLOWS,2.4
+P034,P112,Marcus Zhang,Mei Lindqvist,FOLLOWS,1.5
+P035,P005,Sarah Ivanova,Priya Rivera,FOLLOWS,2.5
+P035,P007,Sarah Ivanova,David Martin,FOLLOWS,2.3
+P035,P010,Sarah Ivanova,Campus Buzz Bot,FOLLOWS,3.4
+P035,P011,Sarah Ivanova,Liam Sharma,FOLLOWS,2.1
+P035,P013,Sarah Ivanova,Kenji Kowalski,FOLLOWS,3.0
+P035,P029,Sarah Ivanova,Mateo Dubois,FOLLOWS,3.1
+P035,P077,Sarah Ivanova,Kenji Menon,FOLLOWS,3.5
+P036,P001,Alex Menon,Dr. Elena Vance,FOLLOWS,1.2
+P036,P010,Alex Menon,Campus Buzz Bot,FOLLOWS,2.6
+P036,P013,Alex Menon,Kenji Kowalski,FOLLOWS,1.1
+P036,P018,Alex Menon,Chloe Becker,FOLLOWS,2.8
+P036,P042,Alex Menon,Aisha Zahra,FOLLOWS,3.5
+P036,P084,Alex Menon,Ingrid Silva,FOLLOWS,2.3
+P037,P007,Priya Rao,David Martin,FOLLOWS,2.5
+P037,P015,Priya Rao,Lucas Al-Mansoor,FOLLOWS,1.9
+P037,P019,Priya Rao,Arjun Lin,FOLLOWS,3.3
+P037,P020,Priya Rao,Ingrid Takahashi,FOLLOWS,2.0
+P037,P043,Priya Rao,Liam Silva,FOLLOWS,2.9
+P037,P103,Priya Rao,David Verma,FOLLOWS,2.7
+P038,P003,Maya Dubois,Sarah Connor,FOLLOWS,1.1
+P038,P008,Maya Dubois,Fatima Schmidt,FOLLOWS,2.6
+P038,P011,Maya Dubois,Liam Sharma,FOLLOWS,1.8
+P038,P017,Maya Dubois,Tariq Nair,FOLLOWS,1.8
+P038,P044,Maya Dubois,Zoe Tanaka,FOLLOWS,2.4
+P038,P050,Maya Dubois,Chloe Diallo,FOLLOWS,2.0
+P038,P062,Maya Dubois,Divya Lindqvist,FOLLOWS,1.6
+P039,P001,David Patel,Dr. Elena Vance,FOLLOWS,3.1
+P039,P002,David Patel,Marcus Chen,FOLLOWS,3.4
+P039,P008,David Patel,Fatima Schmidt,FOLLOWS,2.5
+P039,P021,David Patel,Siddharth Lindqvist,FOLLOWS,1.4
+P039,P099,David Patel,Sarah Schmidt,FOLLOWS,1.2
+P040,P007,Fatima Santos,David Martin,FOLLOWS,2.7
+P040,P013,Fatima Santos,Kenji Kowalski,FOLLOWS,3.3
+P040,P016,Fatima Santos,Mei Haddad,FOLLOWS,1.8
+P040,P018,Fatima Santos,Chloe Becker,FOLLOWS,2.6
+P040,P019,Fatima Santos,Arjun Lin,FOLLOWS,2.7
+P040,P034,Fatima Santos,Marcus Zhang,FOLLOWS,1.3
+P041,P004,Carlos Vance,Alex Morales,FOLLOWS,2.8
+P041,P014,Carlos Vance,Ananya Connor,FOLLOWS,1.2
+P041,P029,Carlos Vance,Mateo Dubois,FOLLOWS,2.4
+P042,P002,Aisha Zahra,Marcus Chen,FOLLOWS,2.6
+P042,P004,Aisha Zahra,Alex Morales,FOLLOWS,1.8
+P042,P008,Aisha Zahra,Fatima Schmidt,FOLLOWS,1.3
+P042,P015,Aisha Zahra,Lucas Al-Mansoor,FOLLOWS,2.8
+P042,P018,Aisha Zahra,Chloe Becker,FOLLOWS,3.4
+P042,P090,Aisha Zahra,Gabriel Schmidt,FOLLOWS,3.5
+P043,P014,Liam Silva,Ananya Connor,FOLLOWS,3.3
+P043,P015,Liam Silva,Lucas Al-Mansoor,FOLLOWS,1.2
+P043,P017,Liam Silva,Tariq Nair,FOLLOWS,2.7
+P043,P020,Liam Silva,Ingrid Takahashi,FOLLOWS,2.3
+P043,P103,Liam Silva,David Verma,FOLLOWS,1.0
+P044,P008,Zoe Tanaka,Fatima Schmidt,FOLLOWS,1.8
+P044,P009,Zoe Tanaka,Carlos Diallo,FOLLOWS,3.4
+P044,P016,Zoe Tanaka,Mei Haddad,FOLLOWS,1.9
+P044,P017,Zoe Tanaka,Tariq Nair,FOLLOWS,2.9
+P044,P020,Zoe Tanaka,Ingrid Takahashi,FOLLOWS,1.5
+P044,P050,Zoe Tanaka,Chloe Diallo,FOLLOWS,3.5
+P044,P056,Zoe Tanaka,Vikram Al-Mansoor,FOLLOWS,1.4
+P044,P092,Zoe Tanaka,Leila Kim,FOLLOWS,1.7
+P045,P008,Kenji Morales,Fatima Schmidt,FOLLOWS,3.0
+P045,P010,Kenji Morales,Campus Buzz Bot,FOLLOWS,2.3
+P045,P075,Kenji Morales,Liam Zhang,FOLLOWS,2.3
+P045,P117,Kenji Morales,Siddharth Ivanova,FOLLOWS,2.8
+P046,P005,Ananya Rivera,Priya Rivera,FOLLOWS,2.3
+P046,P020,Ananya Rivera,Ingrid Takahashi,FOLLOWS,2.7
+P046,P088,Ananya Rivera,Vikram O'Connor,FOLLOWS,3.2
+P047,P003,Lucas O'Connor,Sarah Connor,FOLLOWS,2.5
+P047,P007,Lucas O'Connor,David Martin,FOLLOWS,2.5
+P047,P014,Lucas O'Connor,Ananya Connor,FOLLOWS,1.4
+P047,P065,Lucas O'Connor,Elena Al-Mansoor,FOLLOWS,1.5
+P047,P107,Lucas O'Connor,Liam Haddad,FOLLOWS,2.7
+P048,P001,Mei Martin,Dr. Elena Vance,FOLLOWS,2.6
+P048,P002,Mei Martin,Marcus Chen,FOLLOWS,3.3
+P048,P007,Mei Martin,David Martin,FOLLOWS,2.8
+P048,P013,Mei Martin,Kenji Kowalski,FOLLOWS,1.1
+P048,P014,Mei Martin,Ananya Connor,FOLLOWS,1.9
+P048,P020,Mei Martin,Ingrid Takahashi,FOLLOWS,2.8
+P048,P078,Mei Martin,Ananya Rao,FOLLOWS,3.4
+P048,P114,Mei Martin,Chloe Chen,FOLLOWS,2.5
+P049,P001,Tariq Schmidt,Dr. Elena Vance,FOLLOWS,2.9
+P049,P010,Tariq Schmidt,Campus Buzz Bot,FOLLOWS,3.0
+P049,P012,Tariq Schmidt,Zoe Verma,FOLLOWS,1.6
+P049,P013,Tariq Schmidt,Kenji Kowalski,FOLLOWS,1.6
+P049,P014,Tariq Schmidt,Ananya Connor,FOLLOWS,3.4
+P049,P055,Tariq Schmidt,Nadia Connor,FOLLOWS,3.0
+P049,P103,Tariq Schmidt,David Verma,FOLLOWS,3.3
+P049,P115,Tariq Schmidt,Arjun Santana,FOLLOWS,1.5
+P050,P009,Chloe Diallo,Carlos Diallo,FOLLOWS,2.7
+P050,P014,Chloe Diallo,Ananya Connor,FOLLOWS,2.4
+P050,P016,Chloe Diallo,Mei Haddad,FOLLOWS,2.1
+P050,P080,Chloe Diallo,Mei Patel,FOLLOWS,2.9
+P051,P005,Arjun Kim,Priya Rivera,FOLLOWS,2.9
+P051,P006,Arjun Kim,Maya O'Connor,FOLLOWS,2.3
+P051,P009,Arjun Kim,Carlos Diallo,FOLLOWS,2.0
+P051,P010,Arjun Kim,Campus Buzz Bot,FOLLOWS,1.4
+P051,P013,Arjun Kim,Kenji Kowalski,FOLLOWS,1.5
+P051,P015,Arjun Kim,Lucas Al-Mansoor,FOLLOWS,2.5
+P051,P087,Arjun Kim,Nadia Rivera,FOLLOWS,3.2
+P051,P117,Arjun Kim,Siddharth Ivanova,FOLLOWS,1.1
+P052,P003,Ingrid Sharma,Sarah Connor,FOLLOWS,2.2
+P052,P010,Ingrid Sharma,Campus Buzz Bot,FOLLOWS,1.9
+P052,P014,Ingrid Sharma,Ananya Connor,FOLLOWS,3.3
+P052,P100,Ingrid Sharma,Alex Diallo,FOLLOWS,2.8
+P053,P002,Siddharth Verma,Marcus Chen,FOLLOWS,2.3
+P053,P009,Siddharth Verma,Carlos Diallo,FOLLOWS,1.3
+P053,P013,Siddharth Verma,Kenji Kowalski,FOLLOWS,1.2
+P053,P035,Siddharth Verma,Sarah Ivanova,FOLLOWS,1.4
+P053,P089,Siddharth Verma,Hannah Martin,FOLLOWS,2.1
+P054,P009,Yuki Kowalski,Carlos Diallo,FOLLOWS,2.3
+P054,P010,Yuki Kowalski,Campus Buzz Bot,FOLLOWS,3.1
+P054,P011,Yuki Kowalski,Liam Sharma,FOLLOWS,1.2
+P054,P012,Yuki Kowalski,Zoe Verma,FOLLOWS,3.3
+P054,P013,Yuki Kowalski,Kenji Kowalski,FOLLOWS,3.0
+P054,P014,Yuki Kowalski,Ananya Connor,FOLLOWS,3.2
+P054,P096,Yuki Kowalski,Amara Connor,FOLLOWS,3.3
+P055,P002,Nadia Connor,Marcus Chen,FOLLOWS,2.0
+P055,P010,Nadia Connor,Campus Buzz Bot,FOLLOWS,2.0
+P055,P018,Nadia Connor,Chloe Becker,FOLLOWS,1.9
+P055,P019,Nadia Connor,Arjun Lin,FOLLOWS,2.0
+P055,P049,Nadia Connor,Tariq Schmidt,FOLLOWS,1.2
+P056,P001,Vikram Al-Mansoor,Dr. Elena Vance,FOLLOWS,1.6
+P056,P003,Vikram Al-Mansoor,Sarah Connor,FOLLOWS,1.8
+P056,P008,Vikram Al-Mansoor,Fatima Schmidt,FOLLOWS,1.2
+P057,P005,Hannah Haddad,Priya Rivera,FOLLOWS,2.8
+P057,P008,Hannah Haddad,Fatima Schmidt,FOLLOWS,1.8
+P057,P010,Hannah Haddad,Campus Buzz Bot,FOLLOWS,1.4
+P057,P016,Hannah Haddad,Mei Haddad,FOLLOWS,1.1
+P057,P027,Hannah Haddad,Rohan Menon,FOLLOWS,3.3
+P057,P045,Hannah Haddad,Kenji Morales,FOLLOWS,2.2
+P057,P099,Hannah Haddad,Sarah Schmidt,FOLLOWS,3.1
+P058,P004,Gabriel Nair,Alex Morales,FOLLOWS,2.9
+P058,P006,Gabriel Nair,Maya O'Connor,FOLLOWS,2.2
+P058,P010,Gabriel Nair,Campus Buzz Bot,FOLLOWS,2.5
+P058,P012,Gabriel Nair,Zoe Verma,FOLLOWS,3.3
+P058,P019,Gabriel Nair,Arjun Lin,FOLLOWS,1.0
+P058,P028,Gabriel Nair,Leila Rao,FOLLOWS,1.5
+P059,P007,Rohan Becker,David Martin,FOLLOWS,1.4
+P059,P013,Rohan Becker,Kenji Kowalski,FOLLOWS,3.4
+P059,P019,Rohan Becker,Arjun Lin,FOLLOWS,2.5
+P059,P020,Rohan Becker,Ingrid Takahashi,FOLLOWS,2.1
+P059,P113,Rohan Becker,Tariq Gupta,FOLLOWS,2.9
+P060,P004,Leila Lin,Alex Morales,FOLLOWS,1.6
+P060,P006,Leila Lin,Maya O'Connor,FOLLOWS,1.3
+P060,P010,Leila Lin,Campus Buzz Bot,FOLLOWS,1.6
+P060,P020,Leila Lin,Ingrid Takahashi,FOLLOWS,2.6
+P060,P072,Leila Lin,Fatima Gupta,FOLLOWS,2.6
+P060,P108,Leila Lin,Zoe Nair,FOLLOWS,1.2
+P061,P001,Mateo Takahashi,Dr. Elena Vance,FOLLOWS,3.1
+P061,P003,Mateo Takahashi,Sarah Connor,FOLLOWS,2.2
+P061,P011,Mateo Takahashi,Liam Sharma,FOLLOWS,2.3
+P061,P012,Mateo Takahashi,Zoe Verma,FOLLOWS,2.6
+P061,P017,Mateo Takahashi,Tariq Nair,FOLLOWS,2.4
+P061,P025,Mateo Takahashi,Hannah Zhang,FOLLOWS,2.8
+P061,P103,Mateo Takahashi,David Verma,FOLLOWS,1.7
+P062,P005,Divya Lindqvist,Priya Rivera,FOLLOWS,1.0
+P062,P006,Divya Lindqvist,Maya O'Connor,FOLLOWS,1.9
+P062,P012,Divya Lindqvist,Zoe Verma,FOLLOWS,2.4
+P062,P014,Divya Lindqvist,Ananya Connor,FOLLOWS,1.5
+P062,P015,Divya Lindqvist,Lucas Al-Mansoor,FOLLOWS,2.7
+P062,P050,Divya Lindqvist,Chloe Diallo,FOLLOWS,2.3
+P062,P098,Divya Lindqvist,Marcus Martin,FOLLOWS,1.9
+P062,P104,Divya Lindqvist,Fatima Kowalski,FOLLOWS,3.4
+P063,P008,Julian Gupta,Fatima Schmidt,FOLLOWS,2.4
+P063,P009,Julian Gupta,Carlos Diallo,FOLLOWS,3.0
+P063,P011,Julian Gupta,Liam Sharma,FOLLOWS,2.3
+P063,P014,Julian Gupta,Ananya Connor,FOLLOWS,1.1
+P063,P019,Julian Gupta,Arjun Lin,FOLLOWS,3.2
+P063,P057,Julian Gupta,Hannah Haddad,FOLLOWS,1.1
+P064,P001,Amara Chen,Dr. Elena Vance,FOLLOWS,2.0
+P064,P008,Amara Chen,Fatima Schmidt,FOLLOWS,1.9
+P064,P011,Amara Chen,Liam Sharma,FOLLOWS,2.9
+P064,P013,Amara Chen,Kenji Kowalski,FOLLOWS,1.9
+P064,P015,Amara Chen,Lucas Al-Mansoor,FOLLOWS,1.2
+P064,P040,Amara Chen,Fatima Santos,FOLLOWS,1.6
+P064,P076,Amara Chen,Zoe Ivanova,FOLLOWS,2.6
+P065,P002,Elena Al-Mansoor,Marcus Chen,FOLLOWS,1.3
+P065,P007,Elena Al-Mansoor,David Martin,FOLLOWS,2.5
+P065,P009,Elena Al-Mansoor,Carlos Diallo,FOLLOWS,2.9
+P065,P011,Elena Al-Mansoor,Liam Sharma,FOLLOWS,1.3
+P065,P012,Elena Al-Mansoor,Zoe Verma,FOLLOWS,1.9
+P065,P018,Elena Al-Mansoor,Chloe Becker,FOLLOWS,1.8
+P065,P047,Elena Al-Mansoor,Lucas O'Connor,FOLLOWS,2.6
+P065,P107,Elena Al-Mansoor,Liam Haddad,FOLLOWS,3.1
+P066,P003,Marcus Haddad,Sarah Connor,FOLLOWS,2.7
+P066,P008,Marcus Haddad,Fatima Schmidt,FOLLOWS,3.5
+P066,P014,Marcus Haddad,Ananya Connor,FOLLOWS,2.2
+P066,P042,Marcus Haddad,Aisha Zahra,FOLLOWS,1.5
+P066,P108,Marcus Haddad,Zoe Nair,FOLLOWS,1.3
+P067,P001,Sarah Nair,Dr. Elena Vance,FOLLOWS,2.8
+P067,P003,Sarah Nair,Sarah Connor,FOLLOWS,3.4
+P067,P010,Sarah Nair,Campus Buzz Bot,FOLLOWS,1.1
+P067,P015,Sarah Nair,Lucas Al-Mansoor,FOLLOWS,1.5
+P067,P016,Sarah Nair,Mei Haddad,FOLLOWS,3.0
+P067,P085,Sarah Nair,Siddharth Tanaka,FOLLOWS,3.2
+P068,P010,Alex Becker,Campus Buzz Bot,FOLLOWS,1.8
+P068,P012,Alex Becker,Zoe Verma,FOLLOWS,1.8
+P068,P019,Alex Becker,Arjun Lin,FOLLOWS,2.0
+P068,P104,Alex Becker,Fatima Kowalski,FOLLOWS,3.0
+P068,P110,Alex Becker,Ananya Lin,FOLLOWS,2.2
+P069,P010,Priya Lin,Campus Buzz Bot,FOLLOWS,1.1
+P069,P011,Priya Lin,Liam Sharma,FOLLOWS,2.6
+P069,P012,Priya Lin,Zoe Verma,FOLLOWS,1.7
+P069,P014,Priya Lin,Ananya Connor,FOLLOWS,3.2
+P069,P018,Priya Lin,Chloe Becker,FOLLOWS,1.1
+P069,P057,Priya Lin,Hannah Haddad,FOLLOWS,2.6
+P069,P063,Priya Lin,Julian Gupta,FOLLOWS,1.7
+P069,P099,Priya Lin,Sarah Schmidt,FOLLOWS,3.0
+P070,P004,Maya Takahashi,Alex Morales,FOLLOWS,2.1
+P070,P007,Maya Takahashi,David Martin,FOLLOWS,2.0
+P070,P008,Maya Takahashi,Fatima Schmidt,FOLLOWS,2.1
+P070,P011,Maya Takahashi,Liam Sharma,FOLLOWS,3.4
+P070,P118,Maya Takahashi,Yuki Menon,FOLLOWS,1.8
+P071,P007,David Lindqvist,David Martin,FOLLOWS,1.5
+P071,P010,David Lindqvist,Campus Buzz Bot,FOLLOWS,2.7
+P071,P016,David Lindqvist,Mei Haddad,FOLLOWS,1.9
+P071,P020,David Lindqvist,Ingrid Takahashi,FOLLOWS,3.0
+P071,P101,David Lindqvist,Priya Kim,FOLLOWS,1.7
+P071,P113,David Lindqvist,Tariq Gupta,FOLLOWS,1.2
+P072,P004,Fatima Gupta,Alex Morales,FOLLOWS,2.1
+P072,P007,Fatima Gupta,David Martin,FOLLOWS,2.1
+P072,P008,Fatima Gupta,Fatima Schmidt,FOLLOWS,3.5
+P072,P010,Fatima Gupta,Campus Buzz Bot,FOLLOWS,1.5
+P072,P030,Fatima Gupta,Divya Patel,FOLLOWS,1.7
+P072,P054,Fatima Gupta,Yuki Kowalski,FOLLOWS,1.3
+P073,P005,Carlos Chen,Priya Rivera,FOLLOWS,1.8
+P073,P010,Carlos Chen,Campus Buzz Bot,FOLLOWS,1.7
+P073,P013,Carlos Chen,Kenji Kowalski,FOLLOWS,2.1
+P073,P018,Carlos Chen,Chloe Becker,FOLLOWS,2.8
+P073,P115,Carlos Chen,Arjun Santana,FOLLOWS,1.4
+P074,P001,Aisha Santana,Dr. Elena Vance,FOLLOWS,2.1
+P074,P004,Aisha Santana,Alex Morales,FOLLOWS,2.1
+P074,P005,Aisha Santana,Priya Rivera,FOLLOWS,2.8
+P074,P010,Aisha Santana,Campus Buzz Bot,FOLLOWS,3.3
+P074,P016,Aisha Santana,Mei Haddad,FOLLOWS,2.5
+P074,P056,Aisha Santana,Vikram Al-Mansoor,FOLLOWS,2.1
+P074,P098,Aisha Santana,Marcus Martin,FOLLOWS,2.6
+P074,P110,Aisha Santana,Ananya Lin,FOLLOWS,3.0
+P075,P002,Liam Zhang,Marcus Chen,FOLLOWS,1.1
+P075,P006,Liam Zhang,Maya O'Connor,FOLLOWS,2.7
+P075,P009,Liam Zhang,Carlos Diallo,FOLLOWS,2.0
+P075,P011,Liam Zhang,Liam Sharma,FOLLOWS,2.3
+P075,P016,Liam Zhang,Mei Haddad,FOLLOWS,2.9
+P075,P021,Liam Zhang,Siddharth Lindqvist,FOLLOWS,1.4
+P076,P002,Zoe Ivanova,Marcus Chen,FOLLOWS,1.1
+P076,P003,Zoe Ivanova,Sarah Connor,FOLLOWS,3.1
+P076,P005,Zoe Ivanova,Priya Rivera,FOLLOWS,2.7
+P076,P010,Zoe Ivanova,Campus Buzz Bot,FOLLOWS,2.1
+P076,P016,Zoe Ivanova,Mei Haddad,FOLLOWS,1.3
+P076,P017,Zoe Ivanova,Tariq Nair,FOLLOWS,1.6
+P076,P022,Zoe Ivanova,Yuki Gupta,FOLLOWS,2.6
+P076,P052,Zoe Ivanova,Ingrid Sharma,FOLLOWS,1.9
+P076,P064,Zoe Ivanova,Amara Chen,FOLLOWS,3.4
+P077,P014,Kenji Menon,Ananya Connor,FOLLOWS,1.1
+P077,P018,Kenji Menon,Chloe Becker,FOLLOWS,1.4
+P077,P041,Kenji Menon,Carlos Vance,FOLLOWS,2.1
+P077,P101,Kenji Menon,Priya Kim,FOLLOWS,1.9
+P077,P119,Kenji Menon,Nadia Rao,FOLLOWS,2.1
+P078,P006,Ananya Rao,Maya O'Connor,FOLLOWS,1.2
+P078,P010,Ananya Rao,Campus Buzz Bot,FOLLOWS,1.3
+P078,P014,Ananya Rao,Ananya Connor,FOLLOWS,1.9
+P078,P015,Ananya Rao,Lucas Al-Mansoor,FOLLOWS,1.8
+P078,P018,Ananya Rao,Chloe Becker,FOLLOWS,1.7
+P078,P020,Ananya Rao,Ingrid Takahashi,FOLLOWS,3.4
+P078,P120,Ananya Rao,Vikram Dubois,FOLLOWS,1.1
+P079,P003,Lucas Dubois,Sarah Connor,FOLLOWS,1.5
+P079,P007,Lucas Dubois,David Martin,FOLLOWS,2.3
+P079,P009,Lucas Dubois,Carlos Diallo,FOLLOWS,3.3
+P079,P010,Lucas Dubois,Campus Buzz Bot,FOLLOWS,1.3
+P079,P049,Lucas Dubois,Tariq Schmidt,FOLLOWS,2.9
+P080,P003,Mei Patel,Sarah Connor,FOLLOWS,2.8
+P080,P006,Mei Patel,Maya O'Connor,FOLLOWS,1.5
+P080,P010,Mei Patel,Campus Buzz Bot,FOLLOWS,2.5
+P080,P018,Mei Patel,Chloe Becker,FOLLOWS,2.7
+P080,P086,Mei Patel,Yuki Morales,FOLLOWS,3.5
+P081,P002,Tariq Santos,Marcus Chen,FOLLOWS,1.5
+P081,P008,Tariq Santos,Fatima Schmidt,FOLLOWS,1.3
+P081,P010,Tariq Santos,Campus Buzz Bot,FOLLOWS,1.2
+P081,P016,Tariq Santos,Mei Haddad,FOLLOWS,1.4
+P081,P020,Tariq Santos,Ingrid Takahashi,FOLLOWS,2.8
+P081,P063,Tariq Santos,Julian Gupta,FOLLOWS,3.5
+P081,P099,Tariq Santos,Sarah Schmidt,FOLLOWS,3.0
+P082,P008,Chloe Vance,Fatima Schmidt,FOLLOWS,3.4
+P082,P009,Chloe Vance,Carlos Diallo,FOLLOWS,3.5
+P082,P028,Chloe Vance,Leila Rao,FOLLOWS,2.7
+P082,P046,Chloe Vance,Ananya Rivera,FOLLOWS,2.8
+P082,P094,Chloe Vance,Divya Verma,FOLLOWS,2.4
+P083,P005,Arjun Zahra,Priya Rivera,FOLLOWS,1.7
+P083,P009,Arjun Zahra,Carlos Diallo,FOLLOWS,1.7
+P083,P020,Arjun Zahra,Ingrid Takahashi,FOLLOWS,1.4
+P084,P010,Ingrid Silva,Campus Buzz Bot,FOLLOWS,2.8
+P084,P018,Ingrid Silva,Chloe Becker,FOLLOWS,2.8
+P084,P019,Ingrid Silva,Arjun Lin,FOLLOWS,1.4
+P084,P020,Ingrid Silva,Ingrid Takahashi,FOLLOWS,1.9
+P084,P090,Ingrid Silva,Gabriel Schmidt,FOLLOWS,1.6
+P085,P009,Siddharth Tanaka,Carlos Diallo,FOLLOWS,3.5
+P085,P010,Siddharth Tanaka,Campus Buzz Bot,FOLLOWS,3.0
+P085,P013,Siddharth Tanaka,Kenji Kowalski,FOLLOWS,1.6
+P085,P016,Siddharth Tanaka,Mei Haddad,FOLLOWS,2.2
+P085,P017,Siddharth Tanaka,Tariq Nair,FOLLOWS,1.9
+P085,P019,Siddharth Tanaka,Arjun Lin,FOLLOWS,2.4
+P086,P001,Yuki Morales,Dr. Elena Vance,FOLLOWS,2.2
+P086,P003,Yuki Morales,Sarah Connor,FOLLOWS,3.5
+P086,P008,Yuki Morales,Fatima Schmidt,FOLLOWS,1.3
+P086,P009,Yuki Morales,Carlos Diallo,FOLLOWS,3.2
+P086,P011,Yuki Morales,Liam Sharma,FOLLOWS,1.2
+P086,P050,Yuki Morales,Chloe Diallo,FOLLOWS,2.0
+P086,P116,Yuki Morales,Ingrid Zhang,FOLLOWS,2.8
+P087,P006,Nadia Rivera,Maya O'Connor,FOLLOWS,2.2
+P087,P016,Nadia Rivera,Mei Haddad,FOLLOWS,2.0
+P087,P039,Nadia Rivera,David Patel,FOLLOWS,2.0
+P087,P057,Nadia Rivera,Hannah Haddad,FOLLOWS,2.4
+P087,P099,Nadia Rivera,Sarah Schmidt,FOLLOWS,1.3
+P088,P003,Vikram O'Connor,Sarah Connor,FOLLOWS,1.8
+P088,P010,Vikram O'Connor,Campus Buzz Bot,FOLLOWS,1.2
+P088,P012,Vikram O'Connor,Zoe Verma,FOLLOWS,2.2
+P088,P014,Vikram O'Connor,Ananya Connor,FOLLOWS,2.3
+P088,P016,Vikram O'Connor,Mei Haddad,FOLLOWS,1.3
+P088,P020,Vikram O'Connor,Ingrid Takahashi,FOLLOWS,3.1
+P088,P028,Vikram O'Connor,Leila Rao,FOLLOWS,2.4
+P088,P070,Vikram O'Connor,Maya Takahashi,FOLLOWS,2.5
+P089,P010,Hannah Martin,Campus Buzz Bot,FOLLOWS,2.9
+P089,P011,Hannah Martin,Liam Sharma,FOLLOWS,1.3
+P089,P014,Hannah Martin,Ananya Connor,FOLLOWS,2.3
+P089,P016,Hannah Martin,Mei Haddad,FOLLOWS,3.2
+P089,P071,Hannah Martin,David Lindqvist,FOLLOWS,3.1
+P089,P107,Hannah Martin,Liam Haddad,FOLLOWS,2.3
+P090,P003,Gabriel Schmidt,Sarah Connor,FOLLOWS,1.8
+P090,P015,Gabriel Schmidt,Lucas Al-Mansoor,FOLLOWS,1.4
+P090,P048,Gabriel Schmidt,Mei Martin,FOLLOWS,3.3
+P090,P060,Gabriel Schmidt,Leila Lin,FOLLOWS,1.6
+P091,P013,Rohan Diallo,Kenji Kowalski,FOLLOWS,3.4
+P091,P017,Rohan Diallo,Tariq Nair,FOLLOWS,2.3
+P091,P115,Rohan Diallo,Arjun Santana,FOLLOWS,1.7
+P092,P002,Leila Kim,Marcus Chen,FOLLOWS,1.2
+P092,P007,Leila Kim,David Martin,FOLLOWS,1.5
+P092,P008,Leila Kim,Fatima Schmidt,FOLLOWS,3.4
+P092,P010,Leila Kim,Campus Buzz Bot,FOLLOWS,1.7
+P092,P012,Leila Kim,Zoe Verma,FOLLOWS,2.6
+P092,P014,Leila Kim,Ananya Connor,FOLLOWS,2.5
+P092,P017,Leila Kim,Tariq Nair,FOLLOWS,1.2
+P092,P086,Leila Kim,Yuki Morales,FOLLOWS,2.6
+P092,P098,Leila Kim,Marcus Martin,FOLLOWS,2.5
+P093,P005,Mateo Sharma,Priya Rivera,FOLLOWS,2.5
+P093,P009,Mateo Sharma,Carlos Diallo,FOLLOWS,1.4
+P093,P018,Mateo Sharma,Chloe Becker,FOLLOWS,2.6
+P093,P099,Mateo Sharma,Sarah Schmidt,FOLLOWS,3.3
+P093,P105,Mateo Sharma,Carlos Connor,FOLLOWS,1.8
+P094,P001,Divya Verma,Dr. Elena Vance,FOLLOWS,3.3
+P094,P004,Divya Verma,Alex Morales,FOLLOWS,1.1
+P094,P008,Divya Verma,Fatima Schmidt,FOLLOWS,3.2
+P094,P040,Divya Verma,Fatima Santos,FOLLOWS,1.2
+P094,P064,Divya Verma,Amara Chen,FOLLOWS,3.4
+P095,P003,Julian Kowalski,Sarah Connor,FOLLOWS,2.9
+P095,P004,Julian Kowalski,Alex Morales,FOLLOWS,1.7
+P095,P008,Julian Kowalski,Fatima Schmidt,FOLLOWS,1.5
+P095,P015,Julian Kowalski,Lucas Al-Mansoor,FOLLOWS,2.4
+P095,P018,Julian Kowalski,Chloe Becker,FOLLOWS,2.5
+P095,P023,Julian Kowalski,Nadia Chen,FOLLOWS,1.1
+P095,P053,Julian Kowalski,Siddharth Verma,FOLLOWS,3.2
+P095,P089,Julian Kowalski,Hannah Martin,FOLLOWS,2.4
+P096,P008,Amara Connor,Fatima Schmidt,FOLLOWS,2.6
+P096,P014,Amara Connor,Ananya Connor,FOLLOWS,1.8
+P096,P016,Amara Connor,Mei Haddad,FOLLOWS,1.6
+P096,P019,Amara Connor,Arjun Lin,FOLLOWS,3.0
+P096,P024,Amara Connor,Vikram Santana,FOLLOWS,2.0
+P096,P108,Amara Connor,Zoe Nair,FOLLOWS,2.1
+P097,P003,Elena O'Connor,Sarah Connor,FOLLOWS,2.7
+P097,P005,Elena O'Connor,Priya Rivera,FOLLOWS,1.4
+P097,P007,Elena O'Connor,David Martin,FOLLOWS,2.0
+P097,P009,Elena O'Connor,Carlos Diallo,FOLLOWS,2.2
+P097,P010,Elena O'Connor,Campus Buzz Bot,FOLLOWS,1.9
+P097,P017,Elena O'Connor,Tariq Nair,FOLLOWS,1.4
+P097,P067,Elena O'Connor,Sarah Nair,FOLLOWS,3.2
+P097,P109,Elena O'Connor,Kenji Becker,FOLLOWS,1.8
+P098,P001,Marcus Martin,Dr. Elena Vance,FOLLOWS,3.5
+P098,P010,Marcus Martin,Campus Buzz Bot,FOLLOWS,1.9
+P098,P016,Marcus Martin,Mei Haddad,FOLLOWS,2.0
+P098,P019,Marcus Martin,Arjun Lin,FOLLOWS,2.9
+P098,P086,Marcus Martin,Yuki Morales,FOLLOWS,2.3
+P099,P011,Sarah Schmidt,Liam Sharma,FOLLOWS,1.3
+P099,P012,Sarah Schmidt,Zoe Verma,FOLLOWS,1.6
+P099,P013,Sarah Schmidt,Kenji Kowalski,FOLLOWS,1.3
+P099,P015,Sarah Schmidt,Lucas Al-Mansoor,FOLLOWS,2.1
+P099,P018,Sarah Schmidt,Chloe Becker,FOLLOWS,1.4
+P099,P045,Sarah Schmidt,Kenji Morales,FOLLOWS,1.1
+P099,P051,Sarah Schmidt,Arjun Kim,FOLLOWS,3.4
+P100,P002,Alex Diallo,Marcus Chen,FOLLOWS,3.2
+P100,P008,Alex Diallo,Fatima Schmidt,FOLLOWS,2.0
+P100,P011,Alex Diallo,Liam Sharma,FOLLOWS,3.4
+P100,P014,Alex Diallo,Ananya Connor,FOLLOWS,3.3
+P100,P016,Alex Diallo,Mei Haddad,FOLLOWS,3.0
+P100,P034,Alex Diallo,Marcus Zhang,FOLLOWS,3.3
+P100,P082,Alex Diallo,Chloe Vance,FOLLOWS,2.8
+P100,P118,Alex Diallo,Yuki Menon,FOLLOWS,1.5
+P101,P002,Priya Kim,Marcus Chen,FOLLOWS,1.4
+P101,P004,Priya Kim,Alex Morales,FOLLOWS,3.5
+P101,P005,Priya Kim,Priya Rivera,FOLLOWS,2.2
+P101,P010,Priya Kim,Campus Buzz Bot,FOLLOWS,3.2
+P101,P011,Priya Kim,Liam Sharma,FOLLOWS,2.2
+P101,P017,Priya Kim,Tariq Nair,FOLLOWS,1.2
+P101,P095,Priya Kim,Julian Kowalski,FOLLOWS,2.0
+P102,P001,Maya Sharma,Dr. Elena Vance,FOLLOWS,2.1
+P102,P003,Maya Sharma,Sarah Connor,FOLLOWS,1.6
+P102,P005,Maya Sharma,Priya Rivera,FOLLOWS,2.5
+P102,P014,Maya Sharma,Ananya Connor,FOLLOWS,1.1
+P102,P019,Maya Sharma,Arjun Lin,FOLLOWS,1.7
+P102,P048,Maya Sharma,Mei Martin,FOLLOWS,2.5
+P102,P060,Maya Sharma,Leila Lin,FOLLOWS,3.1
+P103,P003,David Verma,Sarah Connor,FOLLOWS,2.7
+P103,P011,David Verma,Liam Sharma,FOLLOWS,1.7
+P103,P013,David Verma,Kenji Kowalski,FOLLOWS,1.0
+P103,P018,David Verma,Chloe Becker,FOLLOWS,1.3
+P103,P019,David Verma,Arjun Lin,FOLLOWS,1.3
+P103,P097,David Verma,Elena O'Connor,FOLLOWS,1.7
+P104,P003,Fatima Kowalski,Sarah Connor,FOLLOWS,1.9
+P104,P008,Fatima Kowalski,Fatima Schmidt,FOLLOWS,2.0
+P104,P010,Fatima Kowalski,Campus Buzz Bot,FOLLOWS,1.1
+P104,P020,Fatima Kowalski,Ingrid Takahashi,FOLLOWS,1.1
+P104,P116,Fatima Kowalski,Ingrid Zhang,FOLLOWS,2.4
+P105,P001,Carlos Connor,Dr. Elena Vance,FOLLOWS,1.9
+P105,P002,Carlos Connor,Marcus Chen,FOLLOWS,1.7
+P105,P006,Carlos Connor,Maya O'Connor,FOLLOWS,2.0
+P105,P010,Carlos Connor,Campus Buzz Bot,FOLLOWS,2.1
+P105,P011,Carlos Connor,Liam Sharma,FOLLOWS,2.4
+P105,P063,Carlos Connor,Julian Gupta,FOLLOWS,3.1
+P106,P005,Aisha Al-Mansoor,Priya Rivera,FOLLOWS,2.6
+P106,P008,Aisha Al-Mansoor,Fatima Schmidt,FOLLOWS,2.5
+P106,P010,Aisha Al-Mansoor,Campus Buzz Bot,FOLLOWS,1.3
+P106,P012,Aisha Al-Mansoor,Zoe Verma,FOLLOWS,1.2
+P106,P014,Aisha Al-Mansoor,Ananya Connor,FOLLOWS,1.9
+P106,P040,Aisha Al-Mansoor,Fatima Santos,FOLLOWS,3.5
+P106,P088,Aisha Al-Mansoor,Vikram O'Connor,FOLLOWS,2.4
+P106,P112,Aisha Al-Mansoor,Mei Lindqvist,FOLLOWS,1.9
+P107,P003,Liam Haddad,Sarah Connor,FOLLOWS,1.4
+P107,P008,Liam Haddad,Fatima Schmidt,FOLLOWS,2.5
+P107,P013,Liam Haddad,Kenji Kowalski,FOLLOWS,2.0
+P107,P023,Liam Haddad,Nadia Chen,FOLLOWS,1.1
+P107,P113,Liam Haddad,Tariq Gupta,FOLLOWS,1.1
+P108,P001,Zoe Nair,Dr. Elena Vance,FOLLOWS,2.8
+P108,P009,Zoe Nair,Carlos Diallo,FOLLOWS,3.0
+P108,P010,Zoe Nair,Campus Buzz Bot,FOLLOWS,2.3
+P108,P015,Zoe Nair,Lucas Al-Mansoor,FOLLOWS,1.4
+P108,P020,Zoe Nair,Ingrid Takahashi,FOLLOWS,3.2
+P108,P084,Zoe Nair,Ingrid Silva,FOLLOWS,1.3
+P109,P003,Kenji Becker,Sarah Connor,FOLLOWS,3.3
+P109,P006,Kenji Becker,Maya O'Connor,FOLLOWS,1.8
+P109,P010,Kenji Becker,Campus Buzz Bot,FOLLOWS,2.0
+P109,P015,Kenji Becker,Lucas Al-Mansoor,FOLLOWS,2.5
+P109,P018,Kenji Becker,Chloe Becker,FOLLOWS,3.1
+P109,P061,Kenji Becker,Mateo Takahashi,FOLLOWS,2.5
+P109,P085,Kenji Becker,Siddharth Tanaka,FOLLOWS,2.3
+P110,P007,Ananya Lin,David Martin,FOLLOWS,2.3
+P110,P010,Ananya Lin,Campus Buzz Bot,FOLLOWS,2.2
+P110,P013,Ananya Lin,Kenji Kowalski,FOLLOWS,2.4
+P110,P015,Ananya Lin,Lucas Al-Mansoor,FOLLOWS,2.2
+P110,P020,Ananya Lin,Ingrid Takahashi,FOLLOWS,1.0
+P110,P044,Ananya Lin,Zoe Tanaka,FOLLOWS,1.8
+P111,P001,Lucas Takahashi,Dr. Elena Vance,FOLLOWS,1.3
+P111,P009,Lucas Takahashi,Carlos Diallo,FOLLOWS,2.0
+P111,P010,Lucas Takahashi,Campus Buzz Bot,FOLLOWS,1.8
+P111,P012,Lucas Takahashi,Zoe Verma,FOLLOWS,3.2
+P111,P018,Lucas Takahashi,Chloe Becker,FOLLOWS,3.2
+P111,P019,Lucas Takahashi,Arjun Lin,FOLLOWS,2.6
+P111,P057,Lucas Takahashi,Hannah Haddad,FOLLOWS,2.5
+P111,P081,Lucas Takahashi,Tariq Santos,FOLLOWS,1.7
+P112,P010,Mei Lindqvist,Campus Buzz Bot,FOLLOWS,2.6
+P112,P016,Mei Lindqvist,Mei Haddad,FOLLOWS,3.4
+P112,P020,Mei Lindqvist,Ingrid Takahashi,FOLLOWS,2.4
+P112,P052,Mei Lindqvist,Ingrid Sharma,FOLLOWS,1.6
+P112,P076,Mei Lindqvist,Zoe Ivanova,FOLLOWS,1.1
+P113,P005,Tariq Gupta,Priya Rivera,FOLLOWS,2.2
+P113,P007,Tariq Gupta,David Martin,FOLLOWS,2.3
+P113,P009,Tariq Gupta,Carlos Diallo,FOLLOWS,2.8
+P113,P010,Tariq Gupta,Campus Buzz Bot,FOLLOWS,2.9
+P113,P017,Tariq Gupta,Tariq Nair,FOLLOWS,2.0
+P113,P053,Tariq Gupta,Siddharth Verma,FOLLOWS,3.1
+P114,P002,Chloe Chen,Marcus Chen,FOLLOWS,1.6
+P114,P003,Chloe Chen,Sarah Connor,FOLLOWS,2.4
+P114,P005,Chloe Chen,Priya Rivera,FOLLOWS,2.8
+P114,P010,Chloe Chen,Campus Buzz Bot,FOLLOWS,1.5
+P114,P012,Chloe Chen,Zoe Verma,FOLLOWS,2.1
+P114,P019,Chloe Chen,Arjun Lin,FOLLOWS,2.0
+P114,P060,Chloe Chen,Leila Lin,FOLLOWS,2.0
+P114,P078,Chloe Chen,Ananya Rao,FOLLOWS,1.5
+P115,P005,Arjun Santana,Priya Rivera,FOLLOWS,2.3
+P115,P007,Arjun Santana,David Martin,FOLLOWS,2.5
+P115,P010,Arjun Santana,Campus Buzz Bot,FOLLOWS,2.2
+P115,P018,Arjun Santana,Chloe Becker,FOLLOWS,3.1
+P115,P103,Arjun Santana,David Verma,FOLLOWS,2.8
+P115,P109,Arjun Santana,Kenji Becker,FOLLOWS,2.8
+P116,P006,Ingrid Zhang,Maya O'Connor,FOLLOWS,2.3
+P116,P009,Ingrid Zhang,Carlos Diallo,FOLLOWS,2.4
+P116,P010,Ingrid Zhang,Campus Buzz Bot,FOLLOWS,3.5
+P116,P016,Ingrid Zhang,Mei Haddad,FOLLOWS,2.2
+P116,P020,Ingrid Zhang,Ingrid Takahashi,FOLLOWS,1.9
+P116,P062,Ingrid Zhang,Divya Lindqvist,FOLLOWS,3.4
+P116,P086,Ingrid Zhang,Yuki Morales,FOLLOWS,2.1
+P117,P005,Siddharth Ivanova,Priya Rivera,FOLLOWS,2.3
+P117,P008,Siddharth Ivanova,Fatima Schmidt,FOLLOWS,2.4
+P117,P010,Siddharth Ivanova,Campus Buzz Bot,FOLLOWS,2.7
+P117,P021,Siddharth Ivanova,Siddharth Lindqvist,FOLLOWS,3.2
+P117,P075,Siddharth Ivanova,Liam Zhang,FOLLOWS,2.7
+P117,P081,Siddharth Ivanova,Tariq Santos,FOLLOWS,3.0
+P118,P001,Yuki Menon,Dr. Elena Vance,FOLLOWS,1.7
+P118,P004,Yuki Menon,Alex Morales,FOLLOWS,2.2
+P118,P009,Yuki Menon,Carlos Diallo,FOLLOWS,3.4
+P118,P010,Yuki Menon,Campus Buzz Bot,FOLLOWS,1.7
+P118,P015,Yuki Menon,Lucas Al-Mansoor,FOLLOWS,1.7
+P118,P018,Yuki Menon,Chloe Becker,FOLLOWS,3.4
+P118,P058,Yuki Menon,Gabriel Nair,FOLLOWS,3.5
+P118,P082,Yuki Menon,Chloe Vance,FOLLOWS,2.9
+P119,P001,Nadia Rao,Dr. Elena Vance,FOLLOWS,2.8
+P119,P004,Nadia Rao,Alex Morales,FOLLOWS,2.7
+P119,P008,Nadia Rao,Fatima Schmidt,FOLLOWS,2.2
+P119,P010,Nadia Rao,Campus Buzz Bot,FOLLOWS,2.2
+P119,P016,Nadia Rao,Mei Haddad,FOLLOWS,2.4
+P119,P041,Nadia Rao,Carlos Vance,FOLLOWS,3.3
+P119,P059,Nadia Rao,Rohan Becker,FOLLOWS,2.8
+P119,P101,Nadia Rao,Priya Kim,FOLLOWS,1.7
+P120,P010,Vikram Dubois,Campus Buzz Bot,FOLLOWS,2.4
+P120,P015,Vikram Dubois,Lucas Al-Mansoor,FOLLOWS,2.4
+P120,P018,Vikram Dubois,Chloe Becker,FOLLOWS,3.2
+P120,P024,Vikram Dubois,Vikram Santana,FOLLOWS,2.0
+P120,P078,Vikram Dubois,Ananya Rao,FOLLOWS,1.9
